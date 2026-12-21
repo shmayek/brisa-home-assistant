@@ -1,6 +1,6 @@
 # Brisa Studio
 
-Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.7.0 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
+Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.8.0 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
 
 ## Open Studio
 
@@ -76,7 +76,28 @@ Open the web UI and select **EN** in the top bar. The language is shared by all 
 
 Choose **Save & Display** to save changes and pick a frame in one step. If you close the picker, your edits stay saved and current assignments stay in place. Frames already using the screen will also get its updated contents on their next scheduled fetch. If you have no frames, choose **Add frame** in the picker.
 
+## Ready-made templates
+
+Open **Screens → Gallery** to preview eight templates with sample readings. You can also find them on the welcome page or under **Screens → New screen → Template**. Pick a template, choose your Home Assistant entities and select **Create a copy**. You edit only your copy. The template and your existing screens stay intact.
+
+- **Good night** lists open doors and windows, lights left on and unavailable devices.
+- **Time to air out the house?** shows CO₂, humidity and indoor and outdoor temperatures. You can use the current temperature from a weather entity outdoors.
+- **My solar power** pairs Energy Flow with a home consumption chart. Select two different power sensors in W or kW. A battery percentage adds a separate gauge.
+- **Family board** combines today’s calendar, tasks and an editable Doodle.
+- **Good morning** shows the weather, calendar, indoor temperature, humidity and CO₂.
+- **Room temperatures** compares two rooms on a 24-hour chart and shows humidity.
+- **In the garden** shows the weather, soil moisture, light level and temperature.
+- **On the road** shows travel time, distance, vehicle range and battery level.
+
+## Send feedback
+
+Select **? → Send feedback**. Choose **Bug**, **Comment** or **Idea** and describe it. **Open email app** prepares a draft to `feedback@brisaframe.com`. Review it and send it from your email app. Studio includes only your text, the category and its own version. Leave out passwords, pairing codes and personal information.
+
+For webmail or long messages, use **Copy feedback** and the copy button next to the address. If clipboard access is blocked, copy the selected text manually.
+
 ## Choose what a tile shows
+
+- **Weather** displays current and forecast temperatures in whole degrees. Use **Value** for a temperature reading with decimals.
 
 - **Value.** Choose an entity, then open **Displayed value** to see its supported attributes. For example, use the same thermostat in two tiles and choose **Current temperature** in one and **Target temperature** in the other. If the selected attribute disappears, the tile shows **No data**.
 - **Chart.** Choose a sensor, then select **Add second series**. Studio offers sensors with the same unit in Home Assistant. For example, you can compare solar production and home consumption when both sensors report kW. The solid and dashed lines share a scale and a time window of 6, 12 or 24 hours. Editing the unit label does not convert values.

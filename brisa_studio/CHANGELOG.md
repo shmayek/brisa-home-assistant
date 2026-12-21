@@ -1,3 +1,10 @@
+# 0.8.0
+
+- **Send feedback** under the question mark prepares an email draft with your message, category and Studio version. Copy the report and address if you prefer webmail.
+- **Weather** rounds current and forecast temperatures to whole degrees. Other widgets keep their precision.
+- **Screens → Gallery** lets you preview eight templates, including **Good morning**, **Room temperatures**, **In the garden** and **On the road**. Choose your Home Assistant entities and edit a copy. Your existing screens stay intact.
+- No frame firmware update is needed for these changes.
+
 # 0.7.0
 
 - **Value → Displayed value** lets you choose a supported attribute, such as a thermostat’s current or target temperature.
