@@ -1,6 +1,6 @@
 # Brisa Studio
 
-Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.8.0 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
+Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.8.1 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
 
 ## Open Studio
 
@@ -100,7 +100,7 @@ For webmail or long messages, use **Copy feedback** and the copy button next to 
 - **Weather** displays current and forecast temperatures in whole degrees. Use **Value** for a temperature reading with decimals.
 
 - **Value.** Choose an entity, then open **Displayed value** to see its supported attributes. For example, use the same thermostat in two tiles and choose **Current temperature** in one and **Target temperature** in the other. If the selected attribute disappears, the tile shows **No data**.
-- **Chart.** Choose a sensor, then select **Add second series**. Studio offers sensors with the same unit in Home Assistant. For example, you can compare solar production and home consumption when both sensors report kW. The solid and dashed lines share a scale and a time window of 6, 12 or 24 hours. Editing the unit label does not convert values.
+- **Chart.** Choose a sensor, then select **Add second series**. Studio offers sensors with the same unit in Home Assistant. For example, you can compare solar production and home consumption when both sensors report kW. The solid and dashed lines share a scale and a time window of 6, 12 or 24 hours. Under **Show labels**, enter a name beside each line sample. Clear either field to use the sensor name from Home Assistant. Editing the unit label does not convert values.
 - **Calendar.** Choose the first calendar, then select **Choose calendars** to add up to five more. Select **Done**. The combined agenda shows all-day events first, followed by ongoing and upcoming events for today in Home Assistant’s time zone. Each row identifies the source calendar.
 
 ## Energy Flow

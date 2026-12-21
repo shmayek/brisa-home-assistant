@@ -1,3 +1,8 @@
+# 0.8.1
+
+- **Chart** now has separate labels for the solid and dashed lines. Clear a field to use the sensor name from Home Assistant.
+- **Playlists** scroll within Studio when embedded in Home Assistant. Navigation stays visible and the save button follows the list as you edit.
+
 # 0.8.0
 
 - **Send feedback** under the question mark prepares an email draft with your message, category and Studio version. Copy the report and address if you prefer webmail.
