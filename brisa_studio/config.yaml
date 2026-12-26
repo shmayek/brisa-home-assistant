@@ -1,7 +1,7 @@
 name: Brisa Studio
 slug: brisa_studio
 description: "Design Brisa e-paper screens with Home Assistant data, your own images, themes and playlists."
-version: "0.8.1"
+version: "0.8.2"
 arch:
   - aarch64
   - amd64

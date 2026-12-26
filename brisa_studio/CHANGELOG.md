@@ -1,3 +1,10 @@
+# 0.8.2
+
+- Map Home Assistant states to custom names. Add movable labels, readings, icons, frames and pills with conditional colours and icons.
+- Add tiles directly, snap shared edges to the grid by touch or mouse and set icon and value shadows separately.
+- Choose current and forecast weather fields or individual sensors. Tasks use a common text size, consistent spacing and an ellipsis for long entries.
+- Add a weekly family planner, an analogue gauge, a Now Playing tile or a local QR code for guest Wi-Fi, links and text.
+
 # 0.8.1
 
 - **Chart** now has separate labels for the solid and dashed lines. Clear a field to use the sensor name from Home Assistant.

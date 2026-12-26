@@ -1,6 +1,6 @@
 # Brisa Studio
 
-Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.8.1 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
+Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.8.2 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
 
 ## Open Studio
 
@@ -97,11 +97,26 @@ For webmail or long messages, use **Copy feedback** and the copy button next to 
 
 ## Choose what a tile shows
 
-- **Weather** displays current and forecast temperatures in whole degrees. Use **Value** for a temperature reading with decimals.
+- **Weather** shows whole degrees by default. Enable **Custom weather fields** to choose a main reading and up to five details. Choose current metrics, an available forecast period or another sensor. Blank or missing details disappear. Forecast slots move forward with the provider's forecast.
+- **List** aligns tasks at the top. Choose **Auto** or a text size from 16 to 36 px. Long entries end with an ellipsis. Very short tiles may limit the selected size.
+- **Weekly planner** combines up to six calendars from Monday through Sunday in the Home Assistant time zone. Full-height tiles show appointments. Compact tiles show the first appointment or daily counts.
+- **Gauge** reads a numeric sensor. Set the minimum, two thresholds in ascending order and the maximum. The needle stops at either end of the scale while the value retains its actual reading.
+- **Now playing** uses the title, artist and artwork provided by the selected media player. If Home Assistant cannot provide a PNG, JPEG or WebP cover of up to 1 MiB, Studio falls back to an icon. The clock on the planner, gauge and player shows when Studio read the data. The frame updates on its existing wake schedule.
+- **QR code** encodes text, a URL or guest Wi-Fi details locally. Leave the password blank for an open network. Use a disposable guest password. Anyone with access to the project or backups can read it, and anyone who can see the screen or exported image can scan it. Enlarge the tile if the code is too dense.
 
 - **Value.** Choose an entity, then open **Displayed value** to see its supported attributes. For example, use the same thermostat in two tiles and choose **Current temperature** in one and **Target temperature** in the other. If the selected attribute disappears, the tile shows **No data**.
 - **Chart.** Choose a sensor, then select **Add second series**. Studio offers sensors with the same unit in Home Assistant. For example, you can compare solar production and home consumption when both sensors report kW. The solid and dashed lines share a scale and a time window of 6, 12 or 24 hours. Under **Show labels**, enter a name beside each line sample. Clear either field to use the sensor name from Home Assistant. Editing the unit label does not convert values.
 - **Calendar.** Choose the first calendar, then select **Choose calendars** to add up to five more. Select **Done**. The combined agenda shows all-day events first, followed by ongoing and upcoming events for today in Home Assistant’s time zone. Each row identifies the source calendar.
+
+## Arrange and personalise a screen
+
+Select **Add tile** to split the selected area and choose a widget. Drag an edge to snap it to the 12 × 12 grid. Drag the middle onto another tile to swap their contents. Merging keeps the selected widget and moves the others to the clipboard.
+
+Open **Value mapping** on a state, value, level or entity-backed note. Enter the original Home Assistant value, such as `charge_complete`, and the display name. Rules run in order. Exact matches include `unknown` and `unavailable`. Numeric comparisons support thresholds. Unmatched readings retain their usual formatting. For complex expressions, select a template sensor already configured in Home Assistant.
+
+Under **Widgets → Elements**, add a label, value, icon, frame or pill. Drag it into position and use the round handle to resize it. Select it again in the element list to edit its font, precision, colours, background or shadow. An entity rule can override the text, icon or colours. A pill displays the entity value when its text is empty. Elements stay in place when you rearrange the tiles. Check **Preview** for overlaps before saving.
+
+In **Widget appearance**, use **Value shadow** and **Icon shadow** independently. Legacy screens retain their previous appearance. Back up your library before upgrading, as older versions cannot open projects with new widget types.
 
 ## Energy Flow
 
