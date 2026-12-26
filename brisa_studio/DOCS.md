@@ -1,6 +1,6 @@
 # Brisa Studio
 
-Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.8.3 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
+Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.8.4 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
 
 ## Open Studio
 
@@ -70,7 +70,7 @@ Open the web UI and select **EN** in the top bar. The language is shared by all 
 2. Select a tile and search for an entity by name, area or ID. Drag a border to resize the tile. Drag the middle of one tile onto another to swap their contents.
 3. Open **Themes** and pick Nimbus Mono, Classic or Contrast. Set the default font and icon colour, then customise the icon style, shadows and borders. Classic now uses Lato. Existing projects keep Caladea if you saved them with it. Select Classic again or change just the font to switch to Lato.
 4. Select a tile and find **Widget appearance**. Choose from 14 local fonts and three icon colours (black, dark grey and light grey). Choose **From theme** for the font or **Theme** for the colour to follow the screen defaults again.
-5. Turn on **Show icon** and open the picker below it to search 54 icons. Choose **Automatic** to follow the entity or the weather conditions. **Show label** and **Show icon** work independently. Hiding a label keeps its text. Image tiles start with both options off.
+5. Turn on **Show icon** and open the picker below it to search 1,695 local Lucide icons. Common icons have translated names. Search the rest by their English Lucide names. Choose **Automatic** to follow the entity or the weather conditions. **Show label** and **Show icon** work independently. Hiding a label keeps its text. Image tiles start with both options off.
 6. Turn on **Status bar** to show battery level, time and date. A preview with no battery reading shows a question mark in the battery icon. The assigned frame displays its reported percentage, including 0%.
 7. Choose **Save**, then **Preview**. Download the PNG or BMP to see the full image in four shades of grey. Studio generates it locally. The first preview may take a little longer while Chromium starts.
 
@@ -101,7 +101,7 @@ For webmail or long messages, use **Copy feedback** and the copy button next to 
 - **List** aligns tasks at the top. Choose **Auto** or a text size from 16 to 36 px. Long entries end with an ellipsis. Very short tiles may limit the selected size.
 - **Weekly planner** combines up to six calendars from Monday through Sunday in the Home Assistant time zone. Full-height tiles show appointments. Compact tiles show the first appointment or daily counts.
 - **Gauge** reads a numeric sensor. Set the minimum, two thresholds in ascending order and the maximum. The needle stops at either end of the scale while the value retains its actual reading.
-- **Now playing** uses the title, artist and artwork provided by the selected media player. If Home Assistant cannot provide a PNG, JPEG or WebP cover of up to 1 MiB, Studio falls back to an icon. The clock on the planner, gauge and player shows when Studio read the data. The frame updates on its existing wake schedule.
+- **Now playing** uses the title, artist and artwork provided by the selected media player. If Home Assistant cannot provide a PNG, JPEG or WebP cover of up to 1 MiB, Studio falls back to an icon. The clock on the player shows when Studio read the data. The frame updates on its existing wake schedule.
 - **QR code** encodes text, a URL or guest Wi-Fi details locally. Leave the password blank for an open network. Use a disposable guest password. Anyone with access to the project or backups can read it, and anyone who can see the screen or exported image can scan it. Enlarge the tile if the code is too dense.
 
 - **Value.** Choose an entity, then open **Displayed value** to see its supported attributes. For example, use the same thermostat in two tiles and choose **Current temperature** in one and **Target temperature** in the other. If the selected attribute disappears, the tile shows **No data**.
@@ -118,9 +118,9 @@ Choose **Widgets → Custom** to start with a blank tile. Add a label, value, ic
 
 Use **Layers → Screen layers** for elements that stay in place when you rearrange tiles. Existing elements from 0.8.2 remain screen layers. The list below groups other elements by custom tile. Use it to reach an element hidden behind another.
 
-Click or tap an element to edit it. Select a transparent frame by its border. Drag the selection to move it and use the round handle to resize it. **Snap to grid** aligns the top left corner when moving and the bottom right corner when resizing. Use the sliders for precise adjustments. Check **Preview** for overlaps before saving.
+Click or tap an element to edit it. Select a transparent frame by its border. Drag the selection to move it and use the round handle to resize it. **Snap to grid** uses a 4 × 4 pixel grid relative to the screen or custom tile. It aligns the top left corner when moving and the bottom right corner when resizing. Use the sliders for precise adjustments. Check **Preview** for overlaps before saving.
 
-Choose **Home Assistant entity** to search by name, room or ID, or select **Unlink entity** to clear the binding. An entity rule can override the text, icon or colours. A pill displays the entity value when its text is empty.
+Choose **Home Assistant entity** to search by name, room or ID, or select **Unlink entity** to clear the binding. Use the same icon picker for custom icons and their rules. Colour swatches show the four shades. Choose the checkered background for transparency or **Auto** in a rule to keep the element colour. An entity rule can override the text, icon or colours. A pill displays the entity value when its text is empty.
 
 In **Widget appearance**, use **Value shadow** and **Icon shadow** independently. Legacy screens retain their previous appearance. Back up your library before upgrading, as older versions cannot open projects with new widget types.
 

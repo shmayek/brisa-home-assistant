@@ -1,3 +1,10 @@
+# 0.8.4
+
+- Snap screen layers and custom tile elements to a square 4 × 4 pixel grid when moving or resizing them.
+- Search 1,695 offline Lucide icons in the same picker for widgets, custom icons and rules. Choose element and rule colours from e-paper swatches.
+- Long widget names stay centred in the widget picker.
+- Gauge and Weekly planner no longer show the read time. Weekly planner also removes the crossed-out cloud in the header and keeps appointment times.
+
 # 0.8.3
 
 - Choose **Custom** for a blank tile. Labels, readings, icons, frames and pills inside it move with the tile. The **Layers** tab lists screen-wide layers and the elements of each custom tile separately.
