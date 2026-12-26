@@ -1,6 +1,6 @@
 # Brisa Studio
 
-Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.8.2 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
+Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.8.3 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
 
 ## Open Studio
 
@@ -114,7 +114,13 @@ Select **Add tile** to split the selected area and choose a widget. Drag an edge
 
 Open **Value mapping** on a state, value, level or entity-backed note. Enter the original Home Assistant value, such as `charge_complete`, and the display name. Rules run in order. Exact matches include `unknown` and `unavailable`. Numeric comparisons support thresholds. Unmatched readings retain their usual formatting. For complex expressions, select a template sensor already configured in Home Assistant.
 
-Under **Widgets → Elements**, add a label, value, icon, frame or pill. Drag it into position and use the round handle to resize it. Select it again in the element list to edit its font, precision, colours, background or shadow. An entity rule can override the text, icon or colours. A pill displays the entity value when its text is empty. Elements stay in place when you rearrange the tiles. Check **Preview** for overlaps before saving.
+Choose **Widgets → Custom** to start with a blank tile. Add a label, value, icon, frame or pill under **Widget elements**. These elements move with the tile. Resizing the tile adjusts their positions and boxes. A split keeps the composition in the original tile. Merging keeps the selected widget and moves the others to the clipboard. Selecting Custom over a configured widget also puts the previous widget in the clipboard.
+
+Use **Layers → Screen layers** for elements that stay in place when you rearrange tiles. Existing elements from 0.8.2 remain screen layers. The list below groups other elements by custom tile. Use it to reach an element hidden behind another.
+
+Click or tap an element to edit it. Select a transparent frame by its border. Drag the selection to move it and use the round handle to resize it. **Snap to grid** aligns the top left corner when moving and the bottom right corner when resizing. Use the sliders for precise adjustments. Check **Preview** for overlaps before saving.
+
+Choose **Home Assistant entity** to search by name, room or ID, or select **Unlink entity** to clear the binding. An entity rule can override the text, icon or colours. A pill displays the entity value when its text is empty.
 
 In **Widget appearance**, use **Value shadow** and **Icon shadow** independently. Legacy screens retain their previous appearance. Back up your library before upgrading, as older versions cannot open projects with new widget types.
 

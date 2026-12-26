@@ -1,3 +1,10 @@
+# 0.8.3
+
+- Choose **Custom** for a blank tile. Labels, readings, icons, frames and pills inside it move with the tile. The **Layers** tab lists screen-wide layers and the elements of each custom tile separately.
+- Select an existing element directly on the canvas by mouse or touch. Select a transparent frame by its border, or use the list to reach overlapping elements.
+- Search Home Assistant entities by name, room or ID in the same picker as the State widget. You can also unlink an entity.
+- Turn on **Snap to grid** to align elements as you move or resize them. The position and size sliders still allow precise adjustments.
+
 # 0.8.2
 
 - Map Home Assistant states to custom names. Add movable labels, readings, icons, frames and pills with conditional colours and icons.
