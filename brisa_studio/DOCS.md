@@ -1,6 +1,8 @@
 # Brisa Studio
 
-Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.8.4 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
+Design 800 × 480 e-paper screens with data from Home Assistant and your own images. Your projects, themes and schedules stay in your home. Studio 0.8.5 pairs with Brisa Daylo STL (BF-75-GS04STL) running test firmware 1.10.0, 1.11.0 or 1.12.x. PNG and BMP export also works without a frame.
+
+If you installed **Brisa Studio TEST**, leave its frame ports blank and skip pairing. Use the editor, preview and exports with your Home Assistant data. The test app has a separate library.
 
 ## Open Studio
 
@@ -76,6 +78,8 @@ Open the web UI and select **EN** in the top bar. The language is shared by all 
 
 Choose **Save & Display** to save changes and pick a frame in one step. If you close the picker, your edits stay saved and current assignments stay in place. Frames already using the screen will also get its updated contents on their next scheduled fetch. If you have no frames, choose **Add frame** in the picker.
 
+To edit a saved theme, select it under **Themes**, change its appearance and choose **Save theme changes**. Confirm **Replace theme** to keep its name or enter another name to save a copy. Existing screens keep their saved appearance.
+
 ## Ready-made templates
 
 Open **Screens → Gallery** to preview eight templates with sample readings. You can also find them on the welcome page or under **Screens → New screen → Template**. Pick a template, choose your Home Assistant entities and select **Create a copy**. You edit only your copy. The template and your existing screens stay intact.
@@ -99,7 +103,8 @@ For webmail or long messages, use **Copy feedback** and the copy button next to 
 
 - **Weather** shows whole degrees by default. Enable **Custom weather fields** to choose a main reading and up to five details. Choose current metrics, an available forecast period or another sensor. Blank or missing details disappear. Forecast slots move forward with the provider's forecast.
 - **List** aligns tasks at the top. Choose **Auto** or a text size from 16 to 36 px. Long entries end with an ellipsis. Very short tiles may limit the selected size.
-- **Weekly planner** combines up to six calendars from Monday through Sunday in the Home Assistant time zone. Full-height tiles show appointments. Compact tiles show the first appointment or daily counts.
+- **Weekly planner** combines up to six calendars from Monday through Sunday in the Home Assistant time zone. Turn on **Start with today** for a rolling view of today and the next six days. Full-height tiles show appointments. Compact tiles show the first appointment or daily counts.
+- **Comparison** shows two readings, their percentage change and the time Studio read the data. Choose a numeric entity. The default reference is its state 24 hours earlier from Home Assistant history. For two separate readings, such as today's and yesterday's totals, select **Compare with → Second entity** and choose a different entity with the same unit. You can label both values. The difference is divided by the absolute reference value. A zero reference or missing history shows a message instead of a percentage. The frame updates on its usual schedule.
 - **Gauge** reads a numeric sensor. Set the minimum, two thresholds in ascending order and the maximum. The needle stops at either end of the scale while the value retains its actual reading.
 - **Now playing** uses the title, artist and artwork provided by the selected media player. If Home Assistant cannot provide a PNG, JPEG or WebP cover of up to 1 MiB, Studio falls back to an icon. The clock on the player shows when Studio read the data. The frame updates on its existing wake schedule.
 - **QR code** encodes text, a URL or guest Wi-Fi details locally. Leave the password blank for an open network. Use a disposable guest password. Anyone with access to the project or backups can read it, and anyone who can see the screen or exported image can scan it. Enlarge the tile if the code is too dense.
@@ -118,7 +123,11 @@ Choose **Widgets → Custom** to start with a blank tile. Add a label, value, ic
 
 Use **Layers → Screen layers** for elements that stay in place when you rearrange tiles. Existing elements from 0.8.2 remain screen layers. The list below groups other elements by custom tile. Use it to reach an element hidden behind another.
 
-Click or tap an element to edit it. Select a transparent frame by its border. Drag the selection to move it and use the round handle to resize it. **Snap to grid** uses a 4 × 4 pixel grid relative to the screen or custom tile. It aligns the top left corner when moving and the bottom right corner when resizing. Use the sliders for precise adjustments. Check **Preview** for overlaps before saving.
+Drag the grip beside an element or focus it and press the up or down arrow to change the stacking order. Later entries appear in front of earlier entries within the same tile or screen layer list. Select a label or value to align its text left, centre (the default) or right.
+
+When you finish editing an element, select **Done**. In the custom tile settings choose **Save widget** and give it a name. Select it from **My widgets** below the built-in widgets to insert an independent copy, including its entity bindings. Editing a copy or deleting the saved widget leaves other copies intact.
+
+Click or tap an element to edit it. Select a transparent frame by its border. Drag the selection to move it and use the round handle to resize it. **Snap to grid** starts on with an 8 × 8 pixel grid relative to the screen or custom tile. Change **Grid spacing** to 4, 8, 12 or 16 pixels, or switch snapping off. It aligns the top left corner when moving and the bottom right corner when resizing. Use the sliders for precise adjustments. Check **Preview** for overlaps before saving.
 
 Choose **Home Assistant entity** to search by name, room or ID, or select **Unlink entity** to clear the binding. Use the same icon picker for custom icons and their rules. Colour swatches show the four shades. Choose the checkered background for transparency or **Auto** in a rule to keep the element colour. An entity rule can override the text, icon or colours. A pill displays the entity value when its text is empty.
 

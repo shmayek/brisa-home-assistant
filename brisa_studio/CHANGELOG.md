@@ -1,3 +1,12 @@
+# 0.8.5
+
+- Compare a reading with its value 24 hours ago or a second entity in the same unit. See the change in percent and the read time.
+- Start the weekly planner with today to see the next six days, including across weekends.
+- Save custom tiles in **My widgets**, reuse them on other screens and delete saved widgets without affecting placed copies.
+- Drag elements to reorder them or use the arrow keys. Align labels and values left, centre or right. Snapping starts at 8 × 8 pixels with 4, 12 and 16 pixel options.
+- Update a saved theme or save a copy under another name.
+- Colour and icon labels stay centred when they wrap. Icons in the template setup dialog are centred too.
+
 # 0.8.4
 
 - Snap screen layers and custom tile elements to a square 4 × 4 pixel grid when moving or resizing them.
